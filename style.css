@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Rye&family=Saira+Extra+Condensed:wght@700&family=Source+Serif+4:wght@700&family=Poppins:wght@400;600;700&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;color:#000;background:#fff}
+[hidden]{display:none!important}
+table{width:100%;border-collapse:collapse}
+th,td{border:1px solid #000;text-align:center}
+th{background:#eee}
+.controls{max-width:420px;margin:0 auto;padding:12px;text-align:center}
+.controls h1{font-size:18px}
+.controls select,.controls button{width:100%;height:46px;margin-top:10px;font-size:16px;border:1px solid #000;border-radius:4px;background:#fff}
+.controls button,#againBtn{background:#123a6b;color:#fff;font-weight:700}
+#status{margin-top:10px;font-size:14px}
+.page{width:210mm;height:296mm;padding:6mm;background:#fff;overflow:hidden;margin:0 auto}
+.frame{position:relative;isolation:isolate;height:100%;background:#d3e2f3;padding:4mm 5mm;display:flex;flex-direction:column;gap:2.2mm;font:10pt/1.35 Poppins,Arial,sans-serif;color:#000}
+.bg{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+header{display:flex;align-items:center;justify-content:space-between;text-align:center;border-bottom:1mm solid #33ffff;padding-bottom:1.5mm}
+header img{width:19mm;height:19mm;object-fit:contain}
+header h1{font:400 18pt/1.3 Algerian,Rye,serif;color:#8b0054;white-space:nowrap}
+header p{font-size:11.5pt;font-weight:700;color:#4a1fa8}
+header b{display:inline-block;background:#0062c4;color:#fff;font-size:9pt;padding:.3mm 5mm;border-radius:1mm}
+sup{font-size:65%;line-height:0}
+th,td{border:1px solid #6f9479;padding:1.1mm 1.5mm;background:#fff}
+th{background:#dcece5;font-weight:700}
+td:first-child{text-align:left;font-weight:700}
+.v{color:#0052d6;font-weight:700}
+.info th,.info td{text-align:left;padding:.8mm 2mm}
+.info th{width:18%}
+.info td{width:32%;font-size:10.5pt}
+.scale{font-size:7pt}
+.scale th,.scale td{padding:0 1mm;text-align:center}
+h2{text-align:center;font:700 13pt 'Playfair Display',serif;color:#e6005c}
+h3{font-size:10.5pt;text-align:center}
+.split{border-left:2.5px solid #9e8952}
+.sum td,.annual td{text-align:center!important}
+.pair{display:flex;gap:3mm}
+.pair>div{flex:1}
+.small{font-size:8.8pt;margin-top:.8mm}
+.small th,.small td{padding:.6mm 1.2mm}
+.annual{font-size:9pt}
+.verified{text-align:center;color:#137a3c;font-weight:700}
+.signs{display:flex;gap:8mm;margin-top:auto;text-align:center;font-size:8.5pt;font-weight:700}
+.signs div{flex:1;display:flex;flex-direction:column;justify-content:flex-end}
+.signs img,.signs i{height:11mm;object-fit:contain;display:block}
+.signs span{border-top:1px solid #000;padding-top:.8mm}
+.tight th,.tight td{padding-top:.6mm;padding-bottom:.6mm}
+.tight .small th,.tight .small td{padding-top:.2mm;padding-bottom:.2mm}
+.tighter{font-size:9pt!important;gap:1.4mm!important}
+.tighter .small{font-size:8pt}
+#printBtn{background:#000}
+@media screen{.page{border:1px solid #999;margin-bottom:12px}}
+@page{size:A4 portrait;margin:0}
+@media print{
+  .controls{display:none}
+  #result{zoom:1!important}
+  .page{break-after:page;break-inside:avoid}
+  .page:last-child{break-after:auto}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+
+/* ===== fonts, border, centre ===== */
+header p,h3.term{font-family:'Agency FB','Saira Extra Condensed',sans-serif;font-weight:700;letter-spacing:.3px}
+header p{font-size:15pt}
+h3.term{font-size:14pt;color:#8b0054}
+.pair h3.term{color:#00695c}
+.annual th{font-family:'Agency FB','Saira Extra Condensed',sans-serif;font-size:11pt}
+h2{font:700 14pt 'Sitka Banner','Source Serif 4',serif}
+.info th{font-size:9pt;white-space:nowrap;width:16%}
+.info td{width:34%;font-size:10pt}
+.frame{border:2.5px solid #8b0054;padding:5mm 6mm}
+.frame::after{content:'';position:absolute;inset:1.3mm;border:1px solid #9e8952;pointer-events:none}
+.foot{margin-top:auto;display:flex;flex-direction:column;gap:3mm}
+.foot .signs{margin-top:0}
+.foot.below{flex-direction:column-reverse}
+.scale{font-size:7.5pt}
+.controls{width:100%;margin:0 auto;text-align:center}
+.controls select{text-align:center;text-align-last:center}
+#result{margin:0 auto;width:210mm}
+@media print{#result{width:auto}}
